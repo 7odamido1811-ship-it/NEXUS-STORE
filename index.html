@@ -49,10 +49,155 @@
       white-space: nowrap;
       text-align: center;
       justify-content: center;
+     }
+#nexusIntro {
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      background:
+        radial-gradient(circle at 50% 42%, rgba(239, 68, 68, 0.22), transparent 58%),
+        #050407;
+      opacity: 1;
+      visibility: visible;
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+                  visibility 0.65s ease;
+      pointer-events: auto;
     }
+    #nexusIntro.is-leaving {
+      opacity: 0;
+      transform: scale(1.04);
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .nexus-intro-ring {
+      position: relative;
+      width: 96px;
+      height: 96px;
+      display: grid;
+      place-items: center;
+      border-radius: 999px;
+      background: rgba(14, 10, 18, 0.85);
+      border: 1px solid rgba(239, 68, 68, 0.45);
+      box-shadow: 0 0 36px rgba(239, 68, 68, 0.28), inset 0 0 20px rgba(239, 68, 68, 0.14);
+    }
+    .nexus-intro-ring::before {
+      content: "";
+      position: absolute;
+      inset: -6px;
+      border-radius: 999px;
+      border: 2px solid transparent;
+      border-top-color: #ef4444;
+      border-right-color: rgba(239, 68, 68, 0.35);
+      animation: nexusSpin 1.35s linear infinite;
+    }
+    .nexus-intro-svg {
+      width: 52px;
+      height: 52px;
+      overflow: visible;
+    }
+    .nexus-intro-path {
+      fill: none;
+      stroke: #fca5a5;
+      stroke-width: 3.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 180;
+      stroke-dashoffset: 180;
+      filter: drop-shadow(0 0 8px rgba(239, 68, 68, 0.85));
+      animation: nexusDraw 1.05s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .nexus-intro-title {
+      margin: 0;
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #fff;
+      text-shadow: 0 0 22px rgba(239, 68, 68, 0.55);
+      opacity: 0;
+      transform: translateY(8px);
+      animation: nexusFadeUp 0.6s ease 0.25s forwards;
+    }
+    .nexus-intro-bar {
+      width: min(210px, 58vw);
+      height: 3px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      overflow: hidden;
+    }
+    .nexus-intro-bar > i {
+      display: block;
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #991b1b, #ef4444, #fca5a5);
+      box-shadow: 0 0 12px rgba(239, 68, 68, 0.9);
+      animation: nexusLoadBar 1.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes nexusSpin {
+      to { transform: rotate(360deg); }
+    }
+    @keyframes nexusDraw {
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes nexusFadeUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes nexusLoadBar {
+      0% { width: 0%; }
+      65% { width: 78%; }
+      100% { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #nexusIntro { transition: none; }
+      .nexus-intro-ring::before,
+      .nexus-intro-path,
+      .nexus-intro-title,
+      .nexus-intro-bar > i { animation: none !important; opacity: 1; width: 100%; stroke-dashoffset: 0; }
+    }
+
   </style>
 </head>
+<script>
+  (function () {
+    const intro = document.getElementById("nexusIntro");
+    if (!intro) return;
+
+    function killIntro() {
+      intro.classList.add("is-leaving");
+      intro.style.opacity = "0";
+      intro.style.pointerEvents = "none";
+      window.setTimeout(() => {
+        intro.style.display = "none";
+        intro.remove();
+      }, 450);
+    }
+
+    window.setTimeout(killIntro, 2000);
+    window.addEventListener("error", killIntro, { once: true });
+  })();
+</script>
+<script>
+  setTimeout(() => {
+    const el = document.getElementById("nexusIntro");
+    if (el) el.remove();
+  }, 1500);
+</script>
 <body>
+    <div id="nexusIntro" aria-hidden="true">
+    <div class="nexus-intro-ring">
+      <svg class="nexus-intro-svg" viewBox="0 0 64 64">
+        <path class="nexus-intro-path" d="M14 50 V14 L50 50 V14" />
+      </svg>
+    </div>
+    <p class="nexus-intro-title">NEXUS STORE</p>
+    <div class="nexus-intro-bar"><i></i></div>
+  </div>
   <div class="ambient-bg" aria-hidden="true">
     <span class="orb orb-1"></span>
     <span class="orb orb-2"></span>
