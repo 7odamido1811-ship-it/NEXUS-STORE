@@ -14,15 +14,17 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
-  <style>
-    .dev-dock {
-      position: fixed;
-      left: 50%;
-      bottom: max(14px, env(safe-area-inset-bottom));
-      transform: translateX(-50%);
-      width: min(94vw, 440px);
-      max-width: calc(100vw - 24px);
-      display: none;
+<style>
+    body.dev-mode .dev-dock {
+      position: fixed !important;
+      left: 50% !important;
+      right: auto !important;
+      bottom: max(14px, env(safe-area-inset-bottom)) !important;
+      transform: translateX(-50%) !important;
+      width: min(94vw, 440px) !important;
+      max-width: calc(100vw - 24px) !important;
+      margin: 0 !important;
+      display: flex !important;
       flex-direction: column;
       align-items: center;
       gap: 8px;
@@ -33,9 +35,6 @@
       box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
       z-index: 950;
       box-sizing: border-box;
-    }
-    body.dev-mode .dev-dock {
-      display: flex;
     }
     .dev-dock .dev-actions {
       width: 100%;
