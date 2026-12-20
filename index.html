@@ -14,6 +14,44 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <style>
+    .dev-dock {
+      position: fixed;
+      left: 50%;
+      bottom: max(14px, env(safe-area-inset-bottom));
+      transform: translateX(-50%);
+      width: min(94vw, 440px);
+      max-width: calc(100vw - 24px);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 12px;
+      border-radius: 22px;
+      background: rgba(12, 10, 16, 0.94);
+      border: 1px solid rgba(239, 68, 68, 0.45);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
+      z-index: 950;
+      box-sizing: border-box;
+    }
+    body.dev-mode .dev-dock {
+      display: flex;
+    }
+    .dev-dock .dev-actions {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1.35fr 1fr;
+      align-items: center;
+      gap: 8px;
+    }
+    .dev-dock .dev-bubble-btn {
+      width: 100%;
+      min-width: 0;
+      white-space: nowrap;
+      text-align: center;
+      justify-content: center;
+    }
+  </style>
 </head>
 <body>
   <div class="ambient-bg" aria-hidden="true">
@@ -164,9 +202,8 @@
   <div id="devDock" class="dev-dock" aria-hidden="true">
     <span class="dev-pill">تعديل الأسعار</span>
     <div class="dev-actions">
-      <button id="btnPublishCatalog" class="dev-bubble-btn primary" type="button">نشر للكل</button>
-      <button id="btnExportCatalog" class="dev-bubble-btn" type="button">تصدير</button>
       <button id="btnResetDevPrices" class="dev-bubble-btn" type="button">استعادة</button>
+      <button id="btnPublishCatalog" class="dev-bubble-btn primary" type="button">نشر للكل</button>
       <button id="btnExitDev" class="dev-bubble-btn" type="button">إغلاق</button>
     </div>
   </div>
