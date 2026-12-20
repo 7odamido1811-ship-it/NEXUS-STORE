@@ -1,0 +1,1554 @@
+{
+  "games": [
+    {
+      "id": "game-1",
+      "name": "PUBG Mobile",
+      "category": "باتل رويال",
+      "currency": "UC",
+      "method": "id",
+      "inputLabel": "معرّف اللاعب (Player ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "60 UC",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "120 UC",
+          "usd": 1.99,
+          "price": 110
+        },
+        {
+          "label": "300 UC",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "600 UC",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-2",
+      "name": "Free Fire",
+      "category": "باتل رويال",
+      "currency": "Diamonds",
+      "method": "id",
+      "inputLabel": "معرّف اللاعب (Player ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "100 Diamonds",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "210 Diamonds",
+          "usd": 1.99,
+          "price": 110
+        },
+        {
+          "label": "310 Diamonds",
+          "usd": 2.99,
+          "price": 165
+        },
+        {
+          "label": "520 Diamonds",
+          "usd": 4.99,
+          "price": 270
+        }
+      ]
+    },
+    {
+      "id": "game-3",
+      "name": "Call of Duty Mobile",
+      "category": "شوتر",
+      "currency": "CP",
+      "method": "id",
+      "inputLabel": "معرّف اللاعب (UID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "80 CP",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "240 CP",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "420 CP",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "880 CP",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-4",
+      "name": "Blood Strike",
+      "category": "باتل رويال",
+      "currency": "Gold",
+      "method": "id",
+      "inputLabel": "معرّف اللاعب (Player ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "100 Gold",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "300 Gold",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "500 Gold",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "1050 Gold",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-5",
+      "name": "Arena Breakout",
+      "category": "شوتر",
+      "currency": "Bonds",
+      "method": "id",
+      "inputLabel": "معرّف اللاعب (Player ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "60 Bonds",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "310 Bonds",
+          "usd": 4.99,
+          "price": 260
+        },
+        {
+          "label": "630 Bonds",
+          "usd": 9.99,
+          "price": 515
+        },
+        {
+          "label": "950 Bonds",
+          "usd": 11.49,
+          "price": 595
+        }
+      ]
+    },
+    {
+      "id": "game-6",
+      "name": "PUBG New State",
+      "category": "باتل رويال",
+      "currency": "NC",
+      "method": "id",
+      "inputLabel": "معرّف الحساب (Account ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "300 NC",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "1500 NC",
+          "usd": 4.99,
+          "price": 260
+        },
+        {
+          "label": "3000 NC",
+          "usd": 9.99,
+          "price": 515
+        },
+        {
+          "label": "3600 NC",
+          "usd": 11.49,
+          "price": 595
+        }
+      ]
+    },
+    {
+      "id": "game-7",
+      "name": "Farlight 84",
+      "category": "باتل رويال",
+      "currency": "Diamonds",
+      "method": "id",
+      "inputLabel": "معرّف اللاعب (Player ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "80 Diamonds",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "240 Diamonds",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "450 Diamonds",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "900 Diamonds",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-8",
+      "name": "Sausage Man",
+      "category": "باتل رويال",
+      "currency": "Candies",
+      "method": "id",
+      "inputLabel": "معرّف اللاعب (Player ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "60 Candies",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "300 Candies",
+          "usd": 4.99,
+          "price": 260
+        },
+        {
+          "label": "600 Candies",
+          "usd": 9.99,
+          "price": 515
+        },
+        {
+          "label": "700 Candies",
+          "usd": 11.49,
+          "price": 595
+        }
+      ]
+    },
+    {
+      "id": "game-9",
+      "name": "Standoff 2",
+      "category": "شوتر",
+      "currency": "Gold",
+      "method": "id",
+      "inputLabel": "معرّف اللاعب (Player ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "100 Gold",
+          "usd": 1.49,
+          "price": 80
+        },
+        {
+          "label": "250 Gold",
+          "usd": 3.49,
+          "price": 185
+        },
+        {
+          "label": "500 Gold",
+          "usd": 6.49,
+          "price": 340
+        },
+        {
+          "label": "800 Gold",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-10",
+      "name": "Critical Ops",
+      "category": "شوتر",
+      "currency": "Credits",
+      "method": "id",
+      "inputLabel": "معرّف اللاعب (ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "100 Credits",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "300 Credits",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "600 Credits",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "1200 Credits",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-11",
+      "name": "eFootball",
+      "category": "كورة",
+      "currency": "Coins",
+      "method": "id",
+      "inputLabel": "معرّف Konami / اللاعب (ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "130 Coins",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "300 Coins",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "550 Coins",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "1040 Coins",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-12",
+      "name": "EA FC Mobile",
+      "category": "كورة",
+      "currency": "FC Points",
+      "method": "id",
+      "inputLabel": "معرّف اللاعب (Player ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "100 FC Points",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "250 FC Points",
+          "usd": 2.49,
+          "price": 135
+        },
+        {
+          "label": "500 FC Points",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "1050 FC Points",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-13",
+      "name": "Dream League Soccer",
+      "category": "كورة",
+      "currency": "Gems",
+      "method": "id",
+      "inputLabel": "معرّف الحساب (ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "100 Gems",
+          "usd": 1.49,
+          "price": 80
+        },
+        {
+          "label": "300 Gems",
+          "usd": 3.99,
+          "price": 210
+        },
+        {
+          "label": "600 Gems",
+          "usd": 6.99,
+          "price": 365
+        },
+        {
+          "label": "1000 Gems",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-14",
+      "name": "8 Ball Pool",
+      "category": "رياضة",
+      "currency": "Cash/Coins",
+      "method": "id",
+      "inputLabel": "معرّف اللاعب (Unique ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "25 Cash",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "110 Cash",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "250 Cash",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "560 Cash",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-15",
+      "name": "Carrom Pool",
+      "category": "رياضة",
+      "currency": "Gems",
+      "method": "id",
+      "inputLabel": "معرّف اللاعب (Unique ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "100 Gems",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "300 Gems",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "600 Gems",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "1200 Gems",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-16",
+      "name": "Ludo Star",
+      "category": "ألعاب متنوعة",
+      "currency": "Gems",
+      "method": "id",
+      "inputLabel": "معرّف اللاعب (Player ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "100 Gems",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "300 Gems",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "650 Gems",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "1400 Gems",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-17",
+      "name": "Yalla Ludo",
+      "category": "ألعاب متنوعة",
+      "currency": "Diamonds",
+      "method": "id",
+      "inputLabel": "معرّف اللاعب (User ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "100 Diamonds",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "500 Diamonds",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "1000 Diamonds",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "2000 Diamonds",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-18",
+      "name": "Jawaker",
+      "category": "ألعاب متنوعة",
+      "currency": "Tokens",
+      "method": "id",
+      "inputLabel": "رقم اللاعب (Player ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "5000 Tokens",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "15000 Tokens",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "30000 Tokens",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "60000 Tokens",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-19",
+      "name": "Mobile Legends",
+      "category": "ألعاب حروب",
+      "currency": "Diamonds",
+      "method": "id",
+      "inputLabel": "User ID + (Zone ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "86 Diamonds",
+          "usd": 1.49,
+          "price": 80
+        },
+        {
+          "label": "172 Diamonds",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "344 Diamonds",
+          "usd": 5.99,
+          "price": 315
+        },
+        {
+          "label": "706 Diamonds",
+          "usd": 10.99,
+          "price": 570
+        }
+      ]
+    },
+    {
+      "id": "game-20",
+      "name": "Brawl Stars",
+      "category": "ألعاب حروب",
+      "currency": "Gems",
+      "method": "id",
+      "inputLabel": "Player Tag (#...)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "30 Gems",
+          "usd": 1.99,
+          "price": 105
+        },
+        {
+          "label": "80 Gems",
+          "usd": 4.99,
+          "price": 260
+        },
+        {
+          "label": "120 Gems",
+          "usd": 6.99,
+          "price": 365
+        },
+        {
+          "label": "170 Gems",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-21",
+      "name": "Clash Royale",
+      "category": "استراتيجية",
+      "currency": "Gems",
+      "method": "id",
+      "inputLabel": "Player Tag (#...)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "80 Gems",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "250 Gems",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "500 Gems",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "1200 Gems",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-22",
+      "name": "Clash of Clans",
+      "category": "استراتيجية",
+      "currency": "Gems",
+      "method": "id",
+      "inputLabel": "Player Tag (#...)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "80 Gems",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "250 Gems",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "500 Gems",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "1200 Gems",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-23",
+      "name": "Squad Busters",
+      "category": "ألعاب حروب",
+      "currency": "Coins",
+      "method": "id",
+      "inputLabel": "Player Tag (#...)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "10000 Coins",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "50000 Coins",
+          "usd": 4.99,
+          "price": 260
+        },
+        {
+          "label": "100000 Coins",
+          "usd": 9.99,
+          "price": 515
+        },
+        {
+          "label": "120000 Coins",
+          "usd": 11.49,
+          "price": 595
+        }
+      ]
+    },
+    {
+      "id": "game-24",
+      "name": "Honor of Kings",
+      "category": "ألعاب حروب",
+      "currency": "Tokens",
+      "method": "id",
+      "inputLabel": "معرّف اللاعب (UID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "80 Tokens",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "240 Tokens",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "400 Tokens",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "830 Tokens",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-25",
+      "name": "Wild Rift",
+      "category": "ألعاب حروب",
+      "currency": "Wild Cores",
+      "method": "id",
+      "inputLabel": "Riot ID (Name#Tag)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "425 Cores",
+          "usd": 4.99,
+          "price": 255
+        },
+        {
+          "label": "1000 Cores",
+          "usd": 9.99,
+          "price": 510
+        },
+        {
+          "label": "1200 Cores",
+          "usd": 11.49,
+          "price": 590
+        },
+        {
+          "label": "1500 Cores",
+          "usd": 11.49,
+          "price": 595
+        }
+      ]
+    },
+    {
+      "id": "game-26",
+      "name": "Lords Mobile",
+      "category": "استراتيجية",
+      "currency": "Diamonds",
+      "method": "id",
+      "inputLabel": "معرّف IGG ID",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "95 Diamonds",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "285 Diamonds",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "475 Diamonds",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "950 Diamonds",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-27",
+      "name": "Rise of Kingdoms",
+      "category": "استراتيجية",
+      "currency": "Gems",
+      "method": "id",
+      "inputLabel": "Governor ID",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "100 Gems",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "300 Gems",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "500 Gems",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "1050 Gems",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-28",
+      "name": "Whiteout Survival",
+      "category": "استراتيجية",
+      "currency": "Frost Star",
+      "method": "id",
+      "inputLabel": "Player ID",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "99 Frost Star",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "499 Frost Star",
+          "usd": 4.99,
+          "price": 260
+        },
+        {
+          "label": "999 Frost Star",
+          "usd": 9.99,
+          "price": 515
+        },
+        {
+          "label": "1100 Frost Star",
+          "usd": 10.99,
+          "price": 570
+        }
+      ]
+    },
+    {
+      "id": "game-29",
+      "name": "Genshin Impact",
+      "category": "أنمي وRPG",
+      "currency": "Genesis",
+      "method": "id",
+      "inputLabel": "UID + السيرفر",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "60 Genesis",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "180 Genesis",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "300 Genesis",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "500 Genesis",
+          "usd": 8.99,
+          "price": 470
+        }
+      ]
+    },
+    {
+      "id": "game-30",
+      "name": "Honkai Star Rail",
+      "category": "أنمي وRPG",
+      "currency": "Oneiric",
+      "method": "id",
+      "inputLabel": "UID + السيرفر",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "60 Shards",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "180 Shards",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "300 Shards",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "500 Shards",
+          "usd": 8.99,
+          "price": 470
+        }
+      ]
+    },
+    {
+      "id": "game-31",
+      "name": "Zenless Zone Zero",
+      "category": "أنمي وRPG",
+      "currency": "Monochrome",
+      "method": "id",
+      "inputLabel": "UID + السيرفر",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "60 Mono",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "300 Mono",
+          "usd": 4.99,
+          "price": 260
+        },
+        {
+          "label": "500 Mono",
+          "usd": 8.99,
+          "price": 465
+        },
+        {
+          "label": "600 Mono",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-32",
+      "name": "Wuthering Waves",
+      "category": "أنمي وRPG",
+      "currency": "Lunites",
+      "method": "id",
+      "inputLabel": "UID + السيرفر",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "60 Lunites",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "300 Lunites",
+          "usd": 4.99,
+          "price": 260
+        },
+        {
+          "label": "600 Lunites",
+          "usd": 9.99,
+          "price": 515
+        },
+        {
+          "label": "650 Lunites",
+          "usd": 10.99,
+          "price": 570
+        }
+      ]
+    },
+    {
+      "id": "game-33",
+      "name": "Identity V",
+      "category": "أنمي وRPG",
+      "currency": "Echoes",
+      "method": "id",
+      "inputLabel": "ID + السيرفر",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "60 Echoes",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "185 Echoes",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "305 Echoes",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "690 Echoes",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-34",
+      "name": "Solo Leveling Arise",
+      "category": "أنمي وRPG",
+      "currency": "Diamonds",
+      "method": "id",
+      "inputLabel": "Member Code (ID)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "100 Diamonds",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "300 Diamonds",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "500 Diamonds",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "1000 Diamonds",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-35",
+      "name": "TikTok Coins",
+      "category": "تطبيقات ولايف",
+      "currency": "Coins",
+      "method": "id",
+      "inputLabel": "اسم المستخدم (@username)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "70 Coins",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "210 Coins",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "350 Coins",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "700 Coins",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-36",
+      "name": "BIGO Live",
+      "category": "تطبيقات ولايف",
+      "currency": "Diamonds",
+      "method": "id",
+      "inputLabel": "BIGO ID",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "42 Diamonds",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "126 Diamonds",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "210 Diamonds",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "420 Diamonds",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-37",
+      "name": "Likee",
+      "category": "تطبيقات ولايف",
+      "currency": "Diamonds",
+      "method": "id",
+      "inputLabel": "Likee ID",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "100 Diamonds",
+          "usd": 1.99,
+          "price": 105
+        },
+        {
+          "label": "250 Diamonds",
+          "usd": 4.99,
+          "price": 260
+        },
+        {
+          "label": "500 Diamonds",
+          "usd": 9.99,
+          "price": 515
+        },
+        {
+          "label": "550 Diamonds",
+          "usd": 10.99,
+          "price": 570
+        }
+      ]
+    },
+    {
+      "id": "game-38",
+      "name": "Roblox",
+      "category": "بطاقات وأكواد",
+      "currency": "Robux",
+      "method": "code",
+      "inputLabel": "يُرسل كود شحن (Redeem Code)",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "80 Robux",
+          "usd": 0.99,
+          "price": 55
+        },
+        {
+          "label": "240 Robux",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "400 Robux",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "800 Robux",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-39",
+      "name": "Valorant",
+      "category": "بطاقات وأكواد",
+      "currency": "VP",
+      "method": "code",
+      "inputLabel": "يُرسل كود Riot VP",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "125 VP",
+          "usd": 1.49,
+          "price": 80
+        },
+        {
+          "label": "250 VP",
+          "usd": 2.99,
+          "price": 160
+        },
+        {
+          "label": "475 VP",
+          "usd": 4.99,
+          "price": 265
+        },
+        {
+          "label": "1000 VP",
+          "usd": 9.99,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-40",
+      "name": "Fortnite",
+      "category": "بطاقات وأكواد",
+      "currency": "V-Bucks",
+      "method": "code",
+      "inputLabel": "يُرسل كود V-Bucks",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "1000 V-Bucks",
+          "usd": 8.99,
+          "price": 455
+        },
+        {
+          "label": "500 V-Bucks",
+          "usd": 4.99,
+          "price": 260
+        },
+        {
+          "label": "100 V-Bucks",
+          "usd": 1.99,
+          "price": 115
+        },
+        {
+          "label": "1200 V-Bucks",
+          "usd": 10.99,
+          "price": 570
+        }
+      ]
+    },
+    {
+      "id": "game-41",
+      "name": "Minecraft",
+      "category": "بطاقات وأكواد",
+      "currency": "Minecoins",
+      "method": "code",
+      "inputLabel": "يُرسل كود Minecoins",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "320 Coins",
+          "usd": 1.99,
+          "price": 105
+        },
+        {
+          "label": "960 Coins",
+          "usd": 5.99,
+          "price": 310
+        },
+        {
+          "label": "1720 Coins",
+          "usd": 9.99,
+          "price": 515
+        },
+        {
+          "label": "2000 Coins",
+          "usd": 11.49,
+          "price": 595
+        }
+      ]
+    },
+    {
+      "id": "game-42",
+      "name": "Steam Gift Card",
+      "category": "بطاقات وأكواد",
+      "currency": "USD",
+      "method": "code",
+      "inputLabel": "يُرسل كود Steam Wallet",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "$2 Card",
+          "usd": 2,
+          "price": 105
+        },
+        {
+          "label": "$5 Card",
+          "usd": 5,
+          "price": 260
+        },
+        {
+          "label": "$8 Card",
+          "usd": 8,
+          "price": 415
+        },
+        {
+          "label": "$10 Card",
+          "usd": 10,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-43",
+      "name": "PlayStation PSN",
+      "category": "بطاقات وأكواد",
+      "currency": "USD",
+      "method": "code",
+      "inputLabel": "يُرسل كود PSN",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "$2 Card",
+          "usd": 2,
+          "price": 105
+        },
+        {
+          "label": "$5 Card",
+          "usd": 5,
+          "price": 260
+        },
+        {
+          "label": "$10 Card",
+          "usd": 10,
+          "price": 515
+        },
+        {
+          "label": "$11 Card",
+          "usd": 11,
+          "price": 570
+        }
+      ]
+    },
+    {
+      "id": "game-44",
+      "name": "Xbox Gift Card",
+      "category": "بطاقات وأكواد",
+      "currency": "USD",
+      "method": "code",
+      "inputLabel": "يُرسل كود Xbox",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "$2 Card",
+          "usd": 2,
+          "price": 105
+        },
+        {
+          "label": "$5 Card",
+          "usd": 5,
+          "price": 260
+        },
+        {
+          "label": "$10 Card",
+          "usd": 10,
+          "price": 515
+        },
+        {
+          "label": "$11 Card",
+          "usd": 11,
+          "price": 570
+        }
+      ]
+    },
+    {
+      "id": "game-45",
+      "name": "Google Play Card",
+      "category": "بطاقات وأكواد",
+      "currency": "USD",
+      "method": "code",
+      "inputLabel": "يُرسل كود Google Play",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "$2 Card",
+          "usd": 2,
+          "price": 105
+        },
+        {
+          "label": "$5 Card",
+          "usd": 5,
+          "price": 260
+        },
+        {
+          "label": "$10 Card",
+          "usd": 10,
+          "price": 515
+        },
+        {
+          "label": "$11 Card",
+          "usd": 11,
+          "price": 570
+        }
+      ]
+    },
+    {
+      "id": "game-46",
+      "name": "Apple / iTunes",
+      "category": "بطاقات وأكواد",
+      "currency": "USD",
+      "method": "code",
+      "inputLabel": "يُرسل كود App Store",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "$2 Card",
+          "usd": 2,
+          "price": 105
+        },
+        {
+          "label": "$5 Card",
+          "usd": 5,
+          "price": 260
+        },
+        {
+          "label": "$10 Card",
+          "usd": 10,
+          "price": 515
+        },
+        {
+          "label": "$11 Card",
+          "usd": 11,
+          "price": 570
+        }
+      ]
+    },
+    {
+      "id": "game-47",
+      "name": "Razer Gold",
+      "category": "بطاقات وأكواد",
+      "currency": "USD",
+      "method": "code",
+      "inputLabel": "يُرسل كود Razer Gold PIN",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "$1 PIN",
+          "usd": 1,
+          "price": 55
+        },
+        {
+          "label": "$2 PIN",
+          "usd": 2,
+          "price": 110
+        },
+        {
+          "label": "$5 PIN",
+          "usd": 5,
+          "price": 265
+        },
+        {
+          "label": "$10 PIN",
+          "usd": 10,
+          "price": 520
+        }
+      ]
+    },
+    {
+      "id": "game-48",
+      "name": "Nintendo eShop",
+      "category": "بطاقات وأكواد",
+      "currency": "USD",
+      "method": "code",
+      "inputLabel": "يُرسل كود Nintendo",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "$5 Card",
+          "usd": 5,
+          "price": 255
+        },
+        {
+          "label": "$10 Card",
+          "usd": 10,
+          "price": 510
+        },
+        {
+          "label": "$11 Card",
+          "usd": 11,
+          "price": 565
+        },
+        {
+          "label": "$2 Card",
+          "usd": 2,
+          "price": 120
+        }
+      ]
+    },
+    {
+      "id": "game-49",
+      "name": "Discord Nitro",
+      "category": "بطاقات وأكواد",
+      "currency": "Nitro",
+      "method": "code",
+      "inputLabel": "يُرسل رابط/كود هدية Discord",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "Nitro Basic 1M",
+          "usd": 2.99,
+          "price": 155
+        },
+        {
+          "label": "Boost 1M",
+          "usd": 4.99,
+          "price": 260
+        },
+        {
+          "label": "Nitro 1M",
+          "usd": 9.99,
+          "price": 515
+        },
+        {
+          "label": "Basic 3M",
+          "usd": 8.99,
+          "price": 470
+        }
+      ]
+    },
+    {
+      "id": "game-50",
+      "name": "EA App / Origin",
+      "category": "بطاقات وأكواد",
+      "currency": "USD",
+      "method": "code",
+      "inputLabel": "يُرسل كود EA Gift Card",
+      "gift": "+ هدية نقاط/أولوية شحن",
+      "packages": [
+        {
+          "label": "$5 Card",
+          "usd": 5,
+          "price": 255
+        },
+        {
+          "label": "$10 Card",
+          "usd": 10,
+          "price": 510
+        },
+        {
+          "label": "$11 Card",
+          "usd": 11,
+          "price": 565
+        },
+        {
+          "label": "$2 Card",
+          "usd": 2,
+          "price": 120
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="crimson">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070508" />
+  <meta name="description" content="Nexus Store — Mobile-first game top-up store featuring 50 popular titles, ID & code delivery, tiered pricing, and instant order checkout." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Nexus Store — متجر شحن الألعاب" />
+  <meta property="og:description" content="اشحن لعبتك وتواصل وجهًا لوجه عبر Nexus Store." />
+  <meta property="og:type" content="website" />
+  <title>Nexus Store — متجر شحن الألعاب</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="grid-overlay"></span>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-right">
+      <button id="btnToggleSidebar" class="icon-btn" type="button" aria-label="القائمة الجانبية">☰</button>
+      <div class="brand">
+        <strong>Nexus Store</strong>
+        <small id="appVersionBadge">v2.2.0</small>
+      </div>
+    </div>
+
+    <div class="topbar-search">
+      <input id="searchInput" type="search" placeholder="ابحث عن لعبتك..." autocomplete="off" />
+    </div>
+
+    <div class="topbar-left">
+      <a class="tg-pill" href="https://t.me/oda_mostafa" target="_blank" rel="noopener noreferrer">شات المطور</a>
+    </div>
+  </header>
+
+  <div id="sidebarBackdrop" class="backdrop"></div>
+  <aside id="sidebar" class="sidebar" aria-label="تصنيفات الألعاب">
+    <div class="sidebar-head">
+      <strong>تصنيفات الألعاب</strong>
+      <button id="btnCloseSidebar" class="icon-btn" type="button">✕</button>
+    </div>
+    <nav id="categoryList" class="category-list"></nav>
+    <div class="sidebar-foot">
+      <div class="social-row" aria-label="جروبات وقنوات العروض">
+        <a class="social-icon" href="https://t.me/nexsstore11" target="_blank" rel="noopener noreferrer" title="تيليجرام العروض" aria-label="تيليجرام العروض">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l16.01-6.16c.73-.3 1.4.18 1.15 1.28l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+          </svg>
+        </a>
+
+        <a class="social-icon" href="https://tiktok.com/@nexus_store_11" target="_blank" rel="noopener noreferrer" title="تيك توك العروض" aria-label="تيك توك العروض">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+          </svg>
+        </a>
+
+        <a class="social-icon" href="https://whatsapp.com/channel/0029VbEeXxBHQbRyAFo5dA2f" target="_blank" rel="noopener noreferrer" title="قناة واتساب العروض" aria-label="قناة واتساب العروض">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.75 14.08c-.24.68-1.4 1.3-1.92 1.38-.49.08-1.12.11-1.8-.11-.42-.13-.95-.31-1.63-.6-2.87-1.24-4.74-4.13-4.88-4.32-.14-.19-1.17-1.56-1.17-2.97 0-1.41.74-2.11 1-2.4.26-.29.57-.36.76-.36.19 0 .38.01.55.02.18.01.41-.07.64.49.24.58.81 1.98.88 2.12.07.14.12.31.02.5-.1.19-.14.31-.28.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.65-.14.26.1 1.66.78 1.95.92.29.14.48.21.55.33.07.12.07.69-.17 1.37z"/>
+          </svg>
+        </a>
+      </div>
+      <p class="social-caption">ادخلوا جروباتنا للعروض المستمرة</p>
+    </div>
+  </aside>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="pill">Nexus Store • شحن مباشر وهدايا</span>
+        <h1>اشحن لعبتك وتواصل وجهًا لوجه</h1>
+        <p>اختر لعبتك وباقتك، اكتب الـ ID أو بيانات الاستلام، وابدأ الشحن فورًا مع هدايا تلقائية على كل باقة.</p>
+      </div>
+
+      <div class="theme-switcher" aria-label="اختيار الثيم">
+        <span class="theme-label">ثيمات متحركة</span>
+        <div class="theme-dots">
+          <button class="theme-dot active" type="button" data-theme="crimson" title="أحمر نيون" style="--dot:#ef4444"></button>
+          <button class="theme-dot" type="button" data-theme="violet" title="بنفسجي نيون" style="--dot:#8b5cf6"></button>
+          <button class="theme-dot" type="button" data-theme="cyan" title="سماوي نيون" style="--dot:#06b6d4"></button>
+          <button class="theme-dot" type="button" data-theme="gold" title="ذهبي ملكي" style="--dot:#f59e0b"></button>
+          <button class="theme-dot" type="button" data-theme="emerald" title="زمردي" style="--dot:#10b981"></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="gamesGrid" class="games-grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <strong>Nexus Store</strong>
+    <div class="social-row footer-socials" aria-label="جروبات وقنوات العروض">
+      <a class="social-icon" href="https://t.me/nexsstore11" target="_blank" rel="noopener noreferrer" title="تيليجرام العروض" aria-label="تيليجرام العروض">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+          <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l16.01-6.16c.73-.3 1.4.18 1.15 1.28l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+        </svg>
+      </a>
+
+      <a class="social-icon" href="https://tiktok.com/@nexus_store_11" target="_blank" rel="noopener noreferrer" title="تيك توك العروض" aria-label="تيك توك العروض">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+          <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+        </svg>
+      </a>
+
+      <a class="social-icon" href="https://whatsapp.com/channel/0029VbEeXxBHQbRyAFo5dA2f" target="_blank" rel="noopener noreferrer" title="قناة واتساب العروض" aria-label="قناة واتساب العروض">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.75 14.08c-.24.68-1.4 1.3-1.92 1.38-.49.08-1.12.11-1.8-.11-.42-.13-.95-.31-1.63-.6-2.87-1.24-4.74-4.13-4.88-4.32-.14-.19-1.17-1.56-1.17-2.97 0-1.41.74-2.11 1-2.4.26-.29.57-.36.76-.36.19 0 .38.01.55.02.18.01.41-.07.64.49.24.58.81 1.98.88 2.12.07.14.12.31.02.5-.1.19-.14.31-.28.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.65-.14.26.1 1.66.78 1.95.92.29.14.48.21.55.33.07.12.07.69-.17 1.37z"/>
+        </svg>
+      </a>
+    </div>
+    <p class="footer-copy">جميع الحقوق محفوظة لـ Nexus Store</p>
+  </footer>
+
+  <!-- نافذة إدخال ID أو بيانات الكود -->
+  <div id="orderModal" class="modal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <strong id="modalTitle">إتمام طلب الشحن</strong>
+        <button id="btnCloseModal" class="icon-btn" type="button">✕</button>
+      </div>
+
+      <div class="summary-box">
+        <div><span class="muted">المتجر:</span> <strong>Nexus Store</strong></div>
+        <div><span class="muted">اللعبة:</span> <strong id="sumGame">—</strong></div>
+        <div><span class="muted">الباقة:</span> <strong id="sumPkg">—</strong></div>
+        <div><span class="muted">السعر:</span> <strong id="sumPrice">—</strong></div>
+        <div><span class="muted">هدية مضافة:</span> <strong id="sumGift">—</strong></div>
+      </div>
+
+      <div class="lbl-row">
+        <label class="lbl" for="playerIdInput">معرّف اللاعب (ID) — مطلوب</label>
+        <button id="btnCopyPlayerId" class="copy-mini" type="button">نسخ</button>
+      </div>
+      <input id="playerIdInput" class="input" type="text" placeholder="مثال: 5123456789" required />
+
+      <label class="lbl" for="customerNameInput">اسمك (اختياري)</label>
+      <input id="customerNameInput" class="input" type="text" placeholder="مثال: محمود" />
+
+      <p id="orderError" class="error-msg"></p>
+
+      <div class="modal-actions">
+        <button id="btnConfirmWhatsapp" class="btn primary" type="button">إرسال لواتساب الشحن</button>
+        <a class="btn ghost" href="https://t.me/oda_mostafa" target="_blank" rel="noopener noreferrer">دخول شات المطور</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- إشعار تفعيل وضع المطور (ثانيتين) -->
+  <div id="hackerOverlay" class="hacker-overlay" aria-hidden="true">
+    <div class="hacker-bubble">
+      <strong>DEV MODE</strong>
+      <span>تم تفعيل وضع المطور</span>
+    </div>
+  </div>
+
+  <!-- Bubble Dock للمطور -->
+  <div id="devDock" class="dev-dock" aria-hidden="true">
+    <span class="dev-pill">تعديل الأسعار</span>
+    <div class="dev-actions">
+      <button id="btnPublishCatalog" class="dev-bubble-btn primary" type="button">نشر للكل</button>
+      <button id="btnExportCatalog" class="dev-bubble-btn" type="button">تصدير</button>
+      <button id="btnResetDevPrices" class="dev-bubble-btn" type="button">استعادة</button>
+      <button id="btnExitDev" class="dev-bubble-btn" type="button">إغلاق</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
